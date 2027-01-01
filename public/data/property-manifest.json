@@ -1,24 +1,24 @@
 {
   "schema_version": "1.0.0",
   "dataset_schema_version": "2.3.0",
-  "generated_at": "2026-12-29T03:04:17.400444+00:00",
+  "generated_at": "2027-01-01T01:28:07.582811+00:00",
   "source_attribution": "財政部國有財產署、法務部行政執行署、臺灣銀行、臺北市政府財政局（政府資料開放授權條款第1版）",
   "current_path": "data/properties/current.json",
   "summary": {
-    "records": 16807,
+    "records": 16797,
     "statuses": {
-      "upcoming": 418,
-      "ended": 16386,
+      "upcoming": 405,
+      "ended": 16389,
       "suspended": 0,
       "unknown": 3
     },
     "with_final_price": 4284,
-    "total_value": 291032638513.0,
+    "total_value": 290967542777.0,
     "counties": 22
   },
   "source_counts": {
-    "fnp-9655": 415,
-    "fnp-results-13144": 13802,
+    "fnp-9655": 395,
+    "fnp-results-13144": 13812,
     "moj-enforcement-177351": 2319,
     "bot-37335": 1,
     "taipei-finance-121364": 270
@@ -27,16 +27,16 @@
     {
       "source_id": "fnp-9655",
       "path": "data/properties/fnp-9655.json",
-      "records": 415,
-      "current_records": 408,
-      "ended_records": 7
+      "records": 395,
+      "current_records": 395,
+      "ended_records": 0
     },
     {
       "source_id": "fnp-results-13144",
       "path": "data/properties/fnp-results-13144.json",
-      "records": 13802,
+      "records": 13812,
       "current_records": 0,
-      "ended_records": 13802
+      "ended_records": 13812
     },
     {
       "source_id": "moj-enforcement-177351",

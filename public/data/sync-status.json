@@ -1,46 +1,46 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-29T03:04:17.400444+00:00",
+  "generated_at": "2027-01-01T01:28:07.582811+00:00",
   "overall": "degraded",
   "sources": {
     "fnp-9655": {
       "status": "success",
-      "records": 415,
-      "attempted_at": "2026-12-29T03:04:17.400444+00:00",
-      "last_success_at": "2026-12-29T03:04:17.400444+00:00",
-      "duration_ms": 1969,
+      "records": 395,
+      "attempted_at": "2027-01-01T01:28:07.582811+00:00",
+      "last_success_at": "2027-01-01T01:28:07.582811+00:00",
+      "duration_ms": 1448,
       "error": null
     },
     "fnp-results-13144": {
       "status": "success",
-      "records": 13802,
-      "attempted_at": "2026-12-29T03:04:17.400444+00:00",
-      "last_success_at": "2026-12-29T03:04:17.400444+00:00",
-      "duration_ms": 9919,
+      "records": 13812,
+      "attempted_at": "2027-01-01T01:28:07.582811+00:00",
+      "last_success_at": "2027-01-01T01:28:07.582811+00:00",
+      "duration_ms": 8088,
       "error": null
     },
     "moj-enforcement-177351": {
       "status": "stale",
       "records": 2319,
-      "attempted_at": "2026-12-29T03:04:17.400444+00:00",
+      "attempted_at": "2027-01-01T01:28:07.582811+00:00",
       "last_success_at": "2026-12-08T06:47:50.736015+00:00",
-      "duration_ms": 90192,
+      "duration_ms": 90478,
       "error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
     },
     "bot-37335": {
       "status": "stale",
       "records": 1,
-      "attempted_at": "2026-12-29T03:04:17.400444+00:00",
+      "attempted_at": "2027-01-01T01:28:07.582811+00:00",
       "last_success_at": "2026-11-04T02:43:23.887435+00:00",
-      "duration_ms": 16346,
+      "duration_ms": 16325,
       "error": "URLError: <urlopen error [Errno 111] Connection refused>"
     },
     "taipei-finance-121364": {
       "status": "success",
       "records": 270,
-      "attempted_at": "2026-12-29T03:04:17.400444+00:00",
-      "last_success_at": "2026-12-29T03:04:17.400444+00:00",
-      "duration_ms": 1180,
+      "attempted_at": "2027-01-01T01:28:07.582811+00:00",
+      "last_success_at": "2027-01-01T01:28:07.582811+00:00",
+      "duration_ms": 1069,
       "error": null
     }
   },
@@ -274,6 +274,18 @@
       "at": "2026-12-29T03:04:17.400444+00:00",
       "overall": "degraded",
       "records": 16807,
+      "sources": {
+        "fnp-9655": "success",
+        "fnp-results-13144": "success",
+        "moj-enforcement-177351": "stale",
+        "bot-37335": "stale",
+        "taipei-finance-121364": "success"
+      }
+    },
+    {
+      "at": "2027-01-01T01:28:07.582811+00:00",
+      "overall": "degraded",
+      "records": 16797,
       "sources": {
         "fnp-9655": "success",
         "fnp-results-13144": "success",
